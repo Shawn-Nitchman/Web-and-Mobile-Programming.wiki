@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming.wiki.git)
+* [Home](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/wiki)
 
 **Web Programming ICP**
 
