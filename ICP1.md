@@ -26,4 +26,32 @@ Having a student email makes getting Github and WebStorm easy and free. Followin
 Now that I had a screenshot of the directories I just need to sync it up and take a screenshot of it. The following picture is me about to sync the local repository. 
 ![Sync of repo](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP1/Documents/snyc%20photo%20to%20git%20hub.png)
 
+### Requirment 4
+
+To create the index.html file I opened up WebStorm and created a new HTML 5 project. It has a basic template already so I just added some simple text saying "Hello World" below is a picture of the WebStorm code and the file saved in the document folder.
+![Webstorm](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP1/Documents/Webstorm%20index.png)
+
+### Requirment 5 and 6
+
+Writing a read me and wiki are very similar with only a few differences. For the read me I just copied the style that I saw on the PowerPoint slide. So it contains a simple explanation of what this repo is and my instructor and my name. The wiki I was updating throughout the ICP, firstly I created a simple wiki with only a home page but as I read the mastering markdown and looking at examples I kept expanding on the wiki to make it look nice and include all the requirements for the ICP.
+
+### Requirment 7
+
+creating a fork was simple as I clicked on the provided link in the assignment for angular. Once on the angular GitHub, I clicked the fork button and from there it was now forked. below is a picture showing it was forked.
+![Fork](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP1/Documents/Fork.png)
+
+### Requirment 8
+
+To make a branch I went back to the home of my repository and clicked on the master branch and then selected a new branch and gave it the name of branch1. Since not much was done at that point all I did was change the read me to include a link to this wiki. Once it was done I saved the changes and then went to the master branch. From there I was able to pull and merge the two branches. Below is a picture of branch1 and the change to the read me.
+![Branch](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP1/Documents/Branch.png)
+
+### Requirment 9
+
+To create an issue I went to the issue tab and clicked on a new issue. Once there I typed in my title and description. I also made sure to give the issue labels. Below is the picture showing the issue. 
+![Issues](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP1/Documents/Issue.png)
+
+### Requirment 10
+
+Now that everything was complete I just needed to add the screenshot into the document folder and sync up the repositories. Once I added a comment I pushed it then all the pictures where now on GitHub. From there I finished up the wiki and created the video showing my steps through the program. 
+
 
