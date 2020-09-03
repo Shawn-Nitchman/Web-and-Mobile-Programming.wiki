@@ -14,7 +14,7 @@ the objective is to learn about the basics of HTML and CSS.
 ### Requirements 1 
 
 Making an HTML page was pretty easy as it follows close with normal programming style in that it has a more rigid style that must be followed. Including all the requirements just required me to look up the syntax on how to make lists, spans, div, etc. In the below images there will be the code and by reading through it you will see that I have the requirements. 
-![creation of repo](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP1/Documents/Creation%20of%20repo.png)
+![creation of repo](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP2/Documentation/Halo1.png)
 
 ### Requirment 2
 
