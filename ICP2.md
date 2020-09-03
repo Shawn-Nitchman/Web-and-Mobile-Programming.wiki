@@ -20,7 +20,7 @@ Making an HTML page was pretty easy as it follows close with normal programming 
 ### Requirment 2
 
 First here is the picture of what our google homepage should have looked like
-![https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP2/Documentation/ToDo.png]
+![google homepage](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP2/Documentation/ToDo.png)
 
 Now there are two problems. First I really struggled with this and second, my work did not save. Starting with what I struggled with is that jumping into it after only making one HTML page it was a lot to take in. There was so much I didn't understand and since I didn't write it I was confused. I spent a few hours on it and barely made any progress. What I first did was looking at the navigation bar and how they made the pictures there. What I did to make the notification icon I went and used the same picture they used for there grid button. Then once I did that I was able to give it a gray background. Then I tried to add the profile but the picture would not show up and was only a blank square. I decided to move on and try the picture at the bottom and again I could get the pictures to show up so it just showed a row of broken images. At least I was able to get it under the search bar. Now the reason I don't just redo it is that I am running out of time and I was so confused the first time I know it would take me a long time. 
 
