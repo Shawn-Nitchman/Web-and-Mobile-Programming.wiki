@@ -6,7 +6,7 @@
 
 1.  [ICP1](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/wiki/ICP1)
 
-2.  [ICP2](google.com)
+2.  [ICP2](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/wiki/ICP2)
 
 **App Programming ICP**
 
