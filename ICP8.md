@@ -10,7 +10,7 @@ the objective is to learn about the more of javaScript along with jQuery. Also, 
 # Project and source code
 
 ### Requirements 1 
-###### [Hover images Code](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/tree/master/Web%20Programming/ICP4/Hover%20over)
+###### [Basic Login Code](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/tree/master/App%20Programming/ICP8)
 
 For this requirement, the HTML and CSS file was provided and the only thing I had to do was write the JS file with the correct code to make the program work. For reference to the provided code  [click here.](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/tree/master/Web%20Programming/ICP4/Web_Lesson4/ICP/Hover)
 The picture below is what the website looks like when first running the provided code![default website](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP4/Images/Default%20Hover.png)
@@ -27,6 +27,6 @@ After figuring that out I just had to change the HTML and css elements of the pa
 ![No user](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/Web%20Programming/ICP4/Images/GitHub%20no%20user.png)
 
 ### Summary
-###### [Video](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6d4ca576-3f6f-40e8-a1a1-ac33001543a4)
+###### [Video](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b7da0e8f-b4b5-4643-8cb4-ac5c014643aa)
 
 With my last ICP, I struggled a lot however with this one I struggled because I didn't know how to do the second part as instructed. This time I did watch lots of videos before working on the ICP and working on it before the lecture. It did help a lot and the lecture did help but I still struggle and I think the reason is that I am doing programming I am not used too. However, I am still learning a lot but it does require me to spend a lot of hours every week in this class alone. I am still learning and I now have a better understanding of jQuery and now know what an API is and how to access them. 
