@@ -14,6 +14,10 @@
 
 5.  [ICP5](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/wiki/ICP-5)
 
+6.  [ICP6]()
+
+7.  [ICP7]()
+
 **App Programming ICP**
 
-coming soon
+1.  [ICP8](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/wiki/ICP8)
