@@ -21,8 +21,11 @@ for the code of it most was straight forward as we worked with text boxes and bu
 
 The next biggest challenge was making an implicit intent where it would switch to the default email program of the user and create the email with the correct information. After struggling for a bit I looked at the documentation for sending an email and it made sense and showed how to change the fields of the email. So then I had to get all the information from the user then sent the intent. Below is the code of the implicit intent. 
 
-
 ![code](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/App%20Programming/ICP9/Images/implicit%20intent.png)
+
+Something I forgot to mention in the video is I did learn how to change the app icon so I changed it to an image of the picture in the summary activity. below is a picture of the app with the icon.
+
+![icon](https://github.com/Shawn-Nitchman/Web-and-Mobile-Programming/blob/master/App%20Programming/ICP9/Images/Icon.png) 
 
 
 ### Summary
