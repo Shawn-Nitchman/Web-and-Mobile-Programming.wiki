@@ -26,6 +26,6 @@ The next biggest challenge was making an implicit intent where it would switch t
 
 
 ### Summary
-###### [Video](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b7da0e8f-b4b5-4643-8cb4-ac5c014643aa)
+###### [Video](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=088b05c7-face-4309-b489-ac68004bf730)
 
 This ICP had its challenges but after meeting with the teacher I was able to make sense of stuff that was not completely obvious to me. Messing with the layouts was not too difficult as they made things easier the only thing is knowing what each layout does so we can use the best layout. Also, I was confused about getString(r.string.stuff) then when I met with the teacher I learned about the string resource page then the example code made sense and I was able to finish up my ICP. Doing the intents was easy as I worked with them last time and reading the documentation made sense on how to use them. 
